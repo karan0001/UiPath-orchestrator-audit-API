@@ -1,0 +1,6 @@
+{
+  "Name": "Orchestrator Audit API",
+  "ProjectType": "Process",
+  "Description": "Gets record from orchestrator audit API and saves the name (email) , component (which is used) , Action taken by the user to the component",
+  "MainFile": "Main.xaml"
+}
